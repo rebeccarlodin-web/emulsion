@@ -2,7 +2,7 @@
 
     python3 build.py
 
-laptop:  dist/Emulsion.html   one self-contained file, opened straight from disk
+laptop:  laptop/Emulsion.html   one self-contained file, opened straight from disk
 Android: docs/                an installable web app, served by GitHub Pages
 """
 import base64, gzip, hashlib, json, pathlib
@@ -33,7 +33,7 @@ def page(assets, head=""):
 
 
 # laptop: everything inside one file
-out = ROOT / "dist" / "Emulsion.html"
+out = ROOT / "laptop" / "Emulsion.html"
 out.parent.mkdir(exist_ok=True)
 packed = "".join(f'<script type="application/octet-stream" id="a-{k}">{b64(v)}</script>\n' for k, v in parts.items())
 out.write_text(page(packed + worker), encoding="utf-8")

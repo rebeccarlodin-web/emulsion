@@ -4,8 +4,8 @@ A photo editor that keeps your photos on your own device. No account. Two versio
 
 | Version | Where | How to use it |
 | --- | --- | --- |
-| Laptop | `Emulsion.html`, one file | Open it in Chrome or Edge. Nothing to install. Get it from Releases, or build it. |
-| Android | `docs/`, an installable web app | Open the GitHub Pages address in Chrome on the phone and choose Install app. |
+| Laptop | [`laptop/Emulsion.html`](laptop/Emulsion.html), one file | Open that link, press the download button (Download raw file), then open the saved file in Chrome or Edge. Nothing to install. |
+| Android | <https://rebeccarlodin-web.github.io/emulsion/> | Open the address in Chrome on the phone and choose Install app from the menu. |
 
 The two libraries are separate. Photos and edits do not sync between devices.
 
@@ -33,7 +33,7 @@ You need Python 3 and nothing else:
 
     python3 build.py
 
-This writes the laptop file to `dist/Emulsion.html` (about 82 MB) and refreshes the Android app in `docs/`.
+This writes the laptop file to `laptop/Emulsion.html` (about 82 MB) and refreshes the Android app in `docs/`.
 
 ## What is where
 
@@ -42,6 +42,7 @@ This writes the laptop file to `dist/Emulsion.html` (about 82 MB) and refreshes 
 | `src/` | The app's own code, shared by both versions |
 | `src/cv.worker.js` | People removal, outlines, the painter and other vision code |
 | `src/app.js`, `src/sw.js` | Installing, offline use, sharing and the back button |
+| `laptop/` | The built laptop version, one file |
 | `docs/` | The built Android app. `docs/assets/` holds the compressed libraries and models used by both versions |
 | `vendor/` | Fonts and the list of parts |
 | `build.py` | Builds both versions |
