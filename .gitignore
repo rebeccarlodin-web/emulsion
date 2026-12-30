@@ -1,0 +1,11 @@
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+# keep personal photos out of the repository
+*.NEF
+*.nef
+*.CR2
+*.CR3
+*.ARW
+*.DNG
